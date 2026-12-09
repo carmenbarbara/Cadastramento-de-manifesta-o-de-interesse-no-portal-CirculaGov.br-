@@ -1,1 +1,61 @@
+<div style="display: flex; justify-content: flex-end; align-items: center; gap: 8px; margin: 10px 0;">
+ <span style="font-size: 14px; color: #555; font-weight: bold;">Tamanho do texto:</span>
+ <button onclick="diminuirFonte()" title="Diminuir texto" style="padding: 6px 12px; font-weight: bold; cursor: pointer; border: 1px solid #ccc; border-radius: 4px; background: #f8f9fa;">A-</button>
+ <button onclick="resetarFonte()" title="Tamanho normal" style="padding: 6px 12px; font-weight: bold; cursor: pointer; border: 1px solid #ccc; border-radius: 4px; background: #f8f9fa;">A</button>
+ <button onclick="aumentarFonte()" title="Aumentar texto" style="padding: 6px 12px; font-weight: bold; cursor: pointer; border: 1px solid #ccc; border-radius: 4px; background: #f8f9fa;">A+</button>
 
+ <button onclick="window.print()" style="background-color: #0056b3; color: white; padding: 6px 16px; border: none; border-radius: 5px; font-size: 14px; cursor: pointer; box-shadow: 0 2px 4px rgba(0,0,0,0.2); margin-left: 10px;">
+ 🖨️ Imprimir ou baixar esta página
+ </button>
+</div>
+
+# ETAPA 1 - CADASTRO DO DOADOR
+
+**Passo 01:** Acesse o portal CirculaGov.br (circulagov.sistema.gov.br), clique no botão **“Entrar”** no canto superior direito da tela e, em seguida, selecione a opção **“Sou um usuário privado”**. Clique no botão **“Entrar com gov.br”**.
+
+![Tela inicial](Imagens/Figura1.bmp)
+
+*Figura 1 - Tela inicial*
+
+![Tela de acesso de usuário privado](Imagens/Figura2.bmp)
+
+*Figura 2 - Tela de acesso de usuário privado*
+
+**Passo 02:** Você será direcionado ao portal **“Acesso GovBR”**. Para o acesso, uma opção é usar o CPF e a senha cadastrados no GovBR. Em caso de pessoa jurídica, informe o CPF do sócio responsável pelo processo de doação.
+
+Outra forma de acesso é utilizando o certificado digital. Para isso, clique em **“Seu certificado digital”**, selecione o certificado digital (que deverá estar instalado e plugado previamente no computador).
+
+O login será realizado no GovBR e você será redirecionado novamente à página do CirculaGov.
+
+![Área de login Gov.br](Imagens/Figura3.bmp)
+
+*Figura 3 - Área de login Gov.br*
+
+**Passo 03:** Já logado no CirculaGov com o GovBR, clique no botão **“Alternar perfil do usuário”**, no menu superior.
+
+![Alterar perfil de usuário](Imagens/Figura4.bmp)
+
+*Figura 4 - Alterar perfil de usuário*
+
+**Passo 04:** Na aba **“Alternar perfil do usuário”**, selecione o tipo de usuário do sistema que estará vinculado ao papel ativo, ou seja, que estará apto para manifestar interesse, e clique em **“Confirmar”**.
+
+![Tela de acesso para pessoa física ou jurídica](Imagens/Figura5.png)
+
+*Figura 5 - Tela de acesso para pessoa física ou jurídica*
+
+**Passo 05:** Para o acesso com o perfil da OSC, selecione o nome da empresa. Será apresentada a mensagem de que a empresa é privada, do tipo **OSC/OSCIP**, e que é possível manifestar interesse em anúncio, em conformidade com o Decreto n.º 12.785, de 19/12/2025.
+
+![Tela de acesso para pessoa jurídica do tipo OSC/OSCIP](Imagens/Figura6.png)
+
+*Figura 6 - Tela de acesso para pessoa jurídica do tipo OSC/OSCIP*
+
+**Passo 06:** Para o acesso com o perfil de Cooperativa de Catadores, selecione o nome da empresa. Será apresentada a mensagem de que a empresa é privada, do tipo **Cooperativa de Catadores**, e que é possível manifestar interesse em anúncio, em conformidade com o Decreto n.º 12.785, de 19/12/2025.
+
+![Tela de acesso para pessoa jurídica do tipo Cooperativa de Catadores](Imagens/Figura7.png)
+
+*Figura 7 - Tela de acesso para pessoa jurídica do tipo Cooperativa de Catadores*
+
+<br>
+<div style="text-align: right; margin: 10px 0;">
+ <button onclick="window.print()" style="background-color: #0056b3; color: white; padding: 10px 20px; border: none; border-radius: 5px; font-size: 16px; cursor: pointer; box-shadow: 0 2px 4px rgba(0,0,0,0.2);">
+ 🖨️ 
