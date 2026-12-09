@@ -1,26 +1,29 @@
-site_name: "Tutorial - Cadastro de Manifestação de Interesse no Portal CirculaGov.br "
+site_name: Tutorial - Cadastro de Manifestação de Interesse no Portal CirculaGov.br 
+
 
 theme:
   name: readthedocs
 
+markdown_extensions:
+  - md_in_html
+  - admonition
+  - pymdownx.arithmatex:
+      generic: true
+
 nav:
   - Início: index.md
+  - 1. Cadastro do Doador: cadastro-do-doador.md
+  - 2. Cadastro da Manifestação de Interesse: manifestacao-de-interesse.md
+  - 3. Cancelando Interesse em um Anúncio: cancelando-interesse.md
+  - 4. Autorizada a Doação: autorizada-doacao.md
+  - Versão Completa do material: material-completo.md
 
-  - Prestação de Contas:
-      - "1. Cadastro do Doador": cadastro-do-doador.md
-      - "2. Cadastro da Manifestação de Interesse": manifestacao-de-interesse.md
-      - "3. Cancelando Interesse em um Anúncio": cancelando-interesse.md
-      - "4. Autorizada a Doação": autorizada-doacao.md
-      - "5. Material Completo": material-completo.md
-     
-
+# Configuração dos estilos e scripts customizados
 extra_css:
   - custom.css
+  - css/extra.css
 
 extra_javascript:
-  - js/customs.js
-  - js/fontsize.js
-
-markdown_extensions:
-  - admonition
-  - tables
+  - js/custom.js
+  - js/font-size.js
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
