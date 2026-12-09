@@ -1,0 +1,77 @@
+/* =========================================================
+   AJUSTES GERAIS DE LEITURA
+   ========================================================= */
+
+.wy-nav-content {
+    max-width: 800px !important;
+    margin: 0 auto !important;
+}
+
+@media screen and (max-width: 768px) {
+    .wy-nav-content {
+        max-width: 100% !important;
+        padding: 10px !important;
+    }
+}
+
+body,
+.md-content,
+.wy-nav-content {
+    line-height: 1.65 !important;
+    color: #212529 !important;
+}
+/* =========================================================
+   TABELAS
+   ========================================================= */
+
+/* Remove o comportamento de scroll horizontal */
+.wy-table-responsive {
+    overflow: visible !important;
+    max-width: 100% !important;
+}
+
+/* Ocupa toda a largura disponível */
+.wy-table-responsive table,
+.rst-content table,
+table.docutils {
+    width: 100% !important;
+    max-width: 100% !important;
+    table-layout: auto !important;
+}
+
+/* Cabeçalho */
+table thead th,
+table.docutils thead th {
+    background-color: #005a9c !important;
+    color: #ffffff !important;
+    font-weight: 700 !important;
+}
+
+/* Primeira coluna em negrito */
+table tbody td:first-child,
+table.docutils tbody td:first-child {
+    font-weight: 700;
+}
+
+/* Quebra automática do texto */
+table th,
+table td,
+table.docutils th,
+table.docutils td {
+    white-space: normal !important;
+    word-break: normal !important;
+    overflow-wrap: break-word !important;
+}
+
+/* Ajusta a posição do conteúdo */
+.wy-nav-content {
+    margin: 0 !important;
+    padding: 1.618em 2em !important;
+}
+
+/* Mantém o conteúdo centralizado como no manual SGA */
+.wy-nav-content {
+    max-width: 800px !important;
+    margin: 0 auto !important;
+}
+
