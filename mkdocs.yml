@@ -7,11 +7,11 @@ nav:
   - Início: index.md
 
   - Prestação de Contas:
-      - "1. Cadastro do Doador": o-que-e-prestacao-contas.md
-      - "2. Cadastro da Manifestação de Interesse": papeis-e-responsabilidades.md
-      - "3. Cancelando Interesse em um Anúncio": prazo-e-consequencias.md
-      - "4. Autorizada a Doação": aplicativo-ou-web.md
-      - "5. Material Completo": passo-a-passo-aplicativo.md
+      - "1. Cadastro do Doador": cadastro-do-doador.md
+      - "2. Cadastro da Manifestação de Interesse": manifestacao-de-interesse.md
+      - "3. Cancelando Interesse em um Anúncio": cancelando-interesse.md
+      - "4. Autorizada a Doação": autorizada-doacao.md
+      - "5. Material Completo": material-completo.md
      
 
 extra_css:
