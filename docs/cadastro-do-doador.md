@@ -39,23 +39,25 @@ O login será realizado no GovBR e você será redirecionado novamente à págin
 
 **Passo 04:** Na aba **“Alternar perfil do usuário”**, selecione o tipo de usuário do sistema que estará vinculado ao papel ativo, ou seja, que estará apto para manifestar interesse, e clique em **“Confirmar”**.
 
-![Tela de acesso para pessoa física ou jurídica](Imagens/Figura5.png)
+![Tela de acesso para pessoa física ou jurídica](Imagens/Figura5.bmp)
 
 *Figura 5 - Tela de acesso para pessoa física ou jurídica*
 
 **Passo 05:** Para o acesso com o perfil da OSC, selecione o nome da empresa. Será apresentada a mensagem de que a empresa é privada, do tipo **OSC/OSCIP**, e que é possível manifestar interesse em anúncio, em conformidade com o Decreto n.º 12.785, de 19/12/2025.
 
-![Tela de acesso para pessoa jurídica do tipo OSC/OSCIP](Imagens/Figura6.png)
+![Tela de acesso para pessoa jurídica do tipo OSC/OSCIP](Imagens/Figura6.bmp)
 
 *Figura 6 - Tela de acesso para pessoa jurídica do tipo OSC/OSCIP*
 
 **Passo 06:** Para o acesso com o perfil de Cooperativa de Catadores, selecione o nome da empresa. Será apresentada a mensagem de que a empresa é privada, do tipo **Cooperativa de Catadores**, e que é possível manifestar interesse em anúncio, em conformidade com o Decreto n.º 12.785, de 19/12/2025.
 
-![Tela de acesso para pessoa jurídica do tipo Cooperativa de Catadores](Imagens/Figura7.png)
+![Tela de acesso para pessoa jurídica do tipo Cooperativa de Catadores](Imagens/Figura7.bmp)
 
 *Figura 7 - Tela de acesso para pessoa jurídica do tipo Cooperativa de Catadores*
 
 <br>
 <div style="text-align: right; margin: 10px 0;">
  <button onclick="window.print()" style="background-color: #0056b3; color: white; padding: 10px 20px; border: none; border-radius: 5px; font-size: 16px; cursor: pointer; box-shadow: 0 2px 4px rgba(0,0,0,0.2);">
- 🖨️ 
+ 🖨️ Imprimir ou baixar esta página
+ </button>
+</div>
