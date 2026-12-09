@@ -1,77 +1,48 @@
-/* =========================================================
-   AJUSTES GERAIS DE LEITURA
-   ========================================================= */
-
-.wy-nav-content {
-    max-width: 800px !important;
-    margin: 0 auto !important;
+/* Limita a largura máxima do texto em monitores para conforto visual */
+.wy-nav-content, main, .md-content {
+    max-width: 820px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
 }
 
+/* Em celulares e telas pequenas, ajusta para 100% da largura útil */
 @media screen and (max-width: 768px) {
-    .wy-nav-content {
+    .wy-nav-content, main, .md-content {
         max-width: 100% !important;
         padding: 10px !important;
     }
 }
 
-body,
-.md-content,
-.wy-nav-content {
-    line-height: 1.65 !important;
-    color: #212529 !important;
-}
-/* =========================================================
-   TABELAS
-   ========================================================= */
 
-/* Remove o comportamento de scroll horizontal */
+/* Melhora a acessibilidade e leitura do texto do manual */
+body, .md-content, .wy-nav-content {
+    line-height: 1.65 !important;     /* Dá mais espaço entre as linhas para não embaraçar a vista */
+    color: #212529 !important;        /* Escurece a cor do texto para dar mais contraste com o fundo */
+}
+
+/* --- AJUSTE DE TABELAS: FORÇA QUEBRA DE LINHA E REMOVE BARRA DE ROLAGEM --- */
+
+/* 1. Garante que a tabela ocupe 100% do espaço disponível */
+.wy-table-responsive table, 
+.rst-content table.docutils, 
+table {
+  width: 100% !important;
+  table-layout: auto !important;
+}
+
+/* 2. Força a quebra de linha automática no texto de todas as células */
+.wy-table-responsive table td, 
+.wy-table-responsive table th, 
+.rst-content table td, 
+.rst-content table th, 
+table td, 
+table th {
+  white-space: normal !important;
+  word-wrap: break-word !important;
+  overflow-wrap: break-word !important;
+}
+
+/* 3. Remove o contêiner de rolagem forçada quando o conteúdo couber na tela */
 .wy-table-responsive {
-    overflow: visible !important;
-    max-width: 100% !important;
+  overflow-x: auto !important;
 }
-
-/* Ocupa toda a largura disponível */
-.wy-table-responsive table,
-.rst-content table,
-table.docutils {
-    width: 100% !important;
-    max-width: 100% !important;
-    table-layout: auto !important;
-}
-
-/* Cabeçalho */
-table thead th,
-table.docutils thead th {
-    background-color: #005a9c !important;
-    color: #ffffff !important;
-    font-weight: 700 !important;
-}
-
-/* Primeira coluna em negrito */
-table tbody td:first-child,
-table.docutils tbody td:first-child {
-    font-weight: 700;
-}
-
-/* Quebra automática do texto */
-table th,
-table td,
-table.docutils th,
-table.docutils td {
-    white-space: normal !important;
-    word-break: normal !important;
-    overflow-wrap: break-word !important;
-}
-
-/* Ajusta a posição do conteúdo */
-.wy-nav-content {
-    margin: 0 !important;
-    padding: 1.618em 2em !important;
-}
-
-/* Mantém o conteúdo centralizado como no manual SGA */
-.wy-nav-content {
-    max-width: 800px !important;
-    margin: 0 auto !important;
-}
-
