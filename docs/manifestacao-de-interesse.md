@@ -20,7 +20,7 @@
 **Passo 02:** Será apresentada uma tela com os anúncios disponíveis.
 
 !!! warning "Atenção"
-    As OSC/OSCIP’s e as Cooperativas de Catadores somente poderão manifestar interesse em anúncios de Governo, conforme Decreto nº 12.785, de 19/12/2025.
+    As OSC/OSCIP’s e as Cooperativas de Catadores somente poderão manifestar interesse em anúncios de Governo, conforme Decreto nº  12.785, de 19/12/2025.
 
 ![Tela de anúncios](imagens/Figura09.bmp)
 
