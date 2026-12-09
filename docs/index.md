@@ -11,7 +11,15 @@
 
 <p style="font-weight: bold; color: #d9534f; margin-top: -5px; margin-bottom: 20px;">PÚBLICO-ALVO: USUÁRIOS PRIVADOS (ORGANIZAÇÕES DA SOCIEDADE CIVIL- OSC e COOPERATIVAS DE CATADORES)</p>
 
+# TUTORIAL CADASTRAMENTO DE MANIFESTAÇÃO DE INTERESSE NO PORTAL CIRCULAGOV.BR
 
+**Objetivo:** Este passo a passo tem a finalidade de orientar os usuários privados (OSC’s e Cooperativas de Catadores) que desejam realizar o cadastro de manifestação de interesse em um anúncio de doação por meio do sistema CirculaGov (circulagov.sistema.gov.br).
+
+## Acesso ao CirculaGov
+
+Para incluir um anúncio no CirculaGov, é necessário realizar o login no sistema. As pessoas físicas ou jurídicas que desejam doar devem acessar o sistema por meio do Login Único, do GovBr.
+
+## ACESSANDO O CIRCULAGOV COM O LOGIN ÚNICO PARA INCLUIR UM ANÚNCIO
 
 <br>
 <div style="text-align: right; margin: 10px 0;">
