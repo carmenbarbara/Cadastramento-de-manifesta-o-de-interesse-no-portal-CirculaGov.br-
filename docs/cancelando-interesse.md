@@ -19,31 +19,31 @@
 
 **Passo 02:** Ao efetuar o login e acessar o perfil da entidade, clique em **“Interesses da Unidade”**.
 
-![Figura 16](imagens/Figura16.bmp)
+![Figura 16 - Acesso a interesses da unidade](imagens/Figura16.bmp)
 
 *Figura 16 - Acesso a interesses da unidade*
 
 **Passo 03:** Ao visualizar os interesses da unidade, identifique aquele que a unidade deseja excluir o interesse e clique na **“lixeira”**, abaixo do bem interessado.
 
-![Figura 17](imagens/Figura17.bmp)
+![Figura 17 - Interesses da unidade](imagens/Figura17.bmp)
 
 *Figura 17 - Interesses da unidade*
 
 **Passo 04:** Na tela seguinte, aparecerá o resumo do interesse da unidade no bem selecionado. Clique em **“Cancelar interesse”**.
 
-![Figura 18](imagens/Figura18.bmp)
+![Figura 18 - Cancelar interesse](imagens/Figura18.bmp)
 
 *Figura 18 - Cancelar interesse*
 
 **Passo 05:** A seguir, confirme a exclusão de interesse no item.
 
-![Figura 19](imagens/Figura19.bmp)
+![Figura 19 - Confirmação de cancelamento de interesse](imagens/Figura19.png)
 
 *Figura 19 - Confirmação de cancelamento de interesse*
 
 **Passo 06:** Por fim, uma mensagem de confirmação da exclusão do interesse será exibida.
 
-![Figura 20](imagens/Figura20.bmp)
+![Figura 20 - Sucesso da exclusão de interesse](imagens/Figura20.png)
 
 *Figura 20 - Sucesso de exclusão de interesse*
 
