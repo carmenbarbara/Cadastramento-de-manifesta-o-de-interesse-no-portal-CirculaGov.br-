@@ -13,7 +13,6 @@
 </div>
 
 <br aria-hidden="true">
-
 # ETAPA 2 - CADASTRO DA MANIFESTAÇÃO DE INTERESSE
 
 **Passo 01:** O próximo passo é manifestar interesse em um anúncio que preencha os interesses da instituição, de acordo com o bem ou serviço, o tipo de material e em qual categoria de material/serviço se interessa. Devidamente logado e de volta à tela inicial, clique em **“Anúncios”**.
