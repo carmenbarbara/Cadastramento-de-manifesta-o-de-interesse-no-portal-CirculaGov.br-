@@ -13,7 +13,6 @@
 </div>
 
 <br aria-hidden="true">
-
 # ETAPA 4 - AUTORIZADA A DOAÇÃO
 
 **Passo 01:** Para verificar se houve aprovação da doação pleiteada, acesse **“Interesses da Unidade”**.
