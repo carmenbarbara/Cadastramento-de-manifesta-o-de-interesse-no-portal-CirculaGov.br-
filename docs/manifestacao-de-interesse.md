@@ -19,7 +19,7 @@
 
 ![Tela de acesso a anúncios](imagens/Figura08.bmp)
 
-*Figura 8 - Tela de acesso a anúncios*
+*Tela de acesso a anúncios*
 
 **Passo 02:** Será apresentada uma tela com os anúncios disponíveis.
 
@@ -28,37 +28,37 @@
 
 ![Tela de anúncios](imagens/Figura09.bmp)
 
-*Figura 9 - Tela de anúncios*
+*Tela de anúncios*
 
 **Passo 03:** Selecione o item desejado clicando sobre ele.
 
 ![Anúncio selecionado](imagens/Figura10.bmp)
 
-*Figura 10 - Anúncio selecionado*
+*Anúncio selecionado*
 
 **Passo 04:** Caso haja interesse no item descrito, para manifestar interesse no bem clique em **“Tenho interesse”**.
 
 ![Manifestação de interesse](imagens/Figura11.bmp)
 
-*Figura 11 - Manifestação de interesse*
+*Manifestação de interesse*
 
 **Passo 05:** Ao clicar em **“Tenho interesse”** será aberta a tela de manifestação de interesse.
 
 ![Inclusão de dados de interesse](imagens/Figura12.bmp)
 
-*Figura 12 - Inclusão de dados de interesse*
+*Inclusão de dados de interesse*
 
 **Passo 06:** Preencha a quantidade interessada, observações (se houverem), e clique em **“Confirmar interesse”**. Nome do interessado, telefone e e-mail estarão preenchidos automaticamente.
 
 ![Confirmação de interesse](imagens/Figura13.bmp)
 
-*Figura 13 - Confirmação de interesse*
+*Confirmação de interesse*
 
 **Passo 07:** Confirme o interesse clicando em **“Sim”**, se for o caso.
 
 ![Confirmação de interesse](imagens/Figura14.bmp)
 
-*Figura 14 - Confirmação de interesse*
+*Confirmação de interesse*
 
 **Passo 08:** Após manifestado interesse, uma mensagem de **“Inclusão realizada com sucesso”** será apresentada.
 
