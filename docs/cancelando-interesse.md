@@ -22,31 +22,31 @@
 
 ![Figura 16 - Acesso a interesses da unidade](imagens/Figura16.bmp)
 
-*Figura 16 - Acesso a interesses da unidade*
+*Acesso a interesses da unidade*
 
 **Passo 03:** Ao visualizar os interesses da unidade, identifique aquele que a unidade deseja excluir o interesse e clique na **“lixeira”**, abaixo do bem interessado.
 
 ![Figura 17 - Interesses da unidade](imagens/Figura17.bmp)
 
-*Figura 17 - Interesses da unidade*
+*Interesses da unidade*
 
 **Passo 04:** Na tela seguinte, aparecerá o resumo do interesse da unidade no bem selecionado. Clique em **“Cancelar interesse”**.
 
 ![Figura 18 - Cancelar interesse](imagens/Figura18.bmp)
 
-*Figura 18 - Cancelar interesse*
+*Cancelar interesse*
 
 **Passo 05:** A seguir, confirme a exclusão de interesse no item.
 
 ![Figura 19 - Confirmação de cancelamento de interesse](imagens/Figura19.bmp)
 
-*Figura 19 - Confirmação de cancelamento de interesse*
+*Confirmação de cancelamento de interesse*
 
 **Passo 06:** Por fim, uma mensagem de confirmação da exclusão do interesse será exibida.
 
 ![Figura 20 - Sucesso da exclusão de interesse](imagens/Figura20.bmp)
 
-*Figura 20 - Sucesso de exclusão de interesse*
+*Sucesso de exclusão de interesse*
 
 <div style="display: flex; justify-content: flex-end; margin: 10px 0;">
  <button onclick="window.print()" style="background-color: #0056b3; color: white; padding: 6px 16px; border: none; border-radius: 5px; font-size: 14px; cursor: pointer; box-shadow: 0 2px 4px rgba(0,0,0,0.2);">
