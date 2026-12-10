@@ -15,6 +15,7 @@
 <br aria-hidden="true">
 
 # ETAPA 2 - CADASTRO DA MANIFESTAÇÃO DE INTERESSE
+
 !!! warning "Atenção"
     As OSC/OSCIP’s e as Cooperativas de Catadores somente poderão manifestar interesse em anúncios de Governo, conforme Decreto nº     12.785, de 19/12/2025.
     
@@ -48,7 +49,8 @@
 
 *Inclusão de dados de interesse*
 
-**Passo 06:** Preencha a quantidade interessada, observações (se houver), e clique em **“Confirmar interesse”**. 
+**Passo 06:** Preencha a quantidade interessada, observações (se houver), e clique em **“Confirmar interesse”**.
+
 !!! warning "Nota"
     Nome do interessado, telefone e e-mail estarão preenchidos automaticamente.
 
