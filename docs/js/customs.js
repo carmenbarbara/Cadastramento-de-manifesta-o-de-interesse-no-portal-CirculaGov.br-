@@ -17,9 +17,7 @@ document.addEventListener('DOMContentLoaded', function() {
     const lightboxImg = document.getElementById('lightbox-image');
     const closeBtn = document.getElementById('lightbox-close');
 
-    const images = document.querySelectorAll('img');
-
-    images.forEach(image => {
+    document.querySelectorAll('img').forEach(image => {
 
         image.style.cursor = 'zoom-in';
 
@@ -68,5 +66,4 @@ document.addEventListener('DOMContentLoaded', function() {
             closeLightbox();
         }
     });
-
 });
