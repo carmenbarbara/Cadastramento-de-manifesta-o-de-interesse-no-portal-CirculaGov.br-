@@ -48,7 +48,9 @@
 
 *Inclusão de dados de interesse*
 
-**Passo 06:** Preencha a quantidade interessada, observações (se houver), e clique em **“Confirmar interesse”**. Nome do interessado, telefone e e-mail estarão preenchidos automaticamente.
+**Passo 06:** Preencha a quantidade interessada, observações (se houver), e clique em **“Confirmar interesse”**. 
+!!! warning "Nota"
+    Nome do interessado, telefone e e-mail estarão preenchidos automaticamente.
 
 ![Confirmação de interesse](imagens/Figura13.bmp)
 
