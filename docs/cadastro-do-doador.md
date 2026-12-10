@@ -44,7 +44,7 @@ O login será realizado no GovBR e você será redirecionado novamente à págin
 
 *Alterar perfil de usuário*
 
-**Passo 04:** Na aba **“Alternar perfil do usuário”**, selecione o tipo de usuário do sistema que estará vinculado ao papel ativo, ou seja, que estará apto para manifestar interesse, e clique em **“Confirmar”**.
+**Passo 04:** Na aba **“Alternar Empresa”**, selecione o tipo de usuário do sistema que estará vinculado ao papel ativo, ou seja, que estará apto para manifestar interesse, e clique em **“Confirmar”**.
 
 ![Figura 05 - Tela de acesso para pessoa física ou jurídica](imagens/Figura05.bmp)
 
