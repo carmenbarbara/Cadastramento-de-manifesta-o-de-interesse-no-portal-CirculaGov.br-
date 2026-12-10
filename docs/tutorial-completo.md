@@ -25,12 +25,13 @@
 Para incluir um anúncio no CirculaGov, é necessário realizar o login no sistema. As pessoas físicas ou jurídicas que desejam doar devem acessar o sistema por meio do Login Único, do GovBr.
 
 ## ACESSANDO O CIRCULAGOV COM O LOGIN ÚNICO PARA INCLUIR UM ANÚNCIO
+## ACESSANDO O CIRCULAGOV COM O LOGIN ÚNICO PARA INCLUIR UM ANÚNCIO
 
 # ETAPA 1 - CADASTRO DO DOADOR
 
-**Passo 01:** Acesse o portal CirculaGov.br (circulagov.sistema.gov.br), clique no botão **“Entrar”** no canto superior direito da tela e, em seguida, selecione a opção **“Sou um usuário privado”**. Clique no botão **“Entrar com gov.br”**.
+**Passo 01:** Acesse o [CirculaGov.br](https://circulagov.sistema.gov.br), clique no botão **“Entrar”** no canto superior direito da tela e, em seguida, selecione a opção **“Sou um usuário privado”**. Clique no botão **“Entrar com gov.br”**.
 
-![Figura 01 - Tela inicial](imagens/Figura01.bmp)
+![Figura 01 - Acesso a interesses da unidade](imagens/Figura01.bmp)
 
 *Tela inicial*
 
@@ -54,7 +55,7 @@ O login será realizado no GovBR e você será redirecionado novamente à págin
 
 *Alterar perfil de usuário*
 
-**Passo 04:** Na aba **“Alternar perfil do usuário”**, selecione o tipo de usuário do sistema que estará vinculado ao papel ativo, ou seja, que estará apto para manifestar interesse, e clique em **“Confirmar”**.
+**Passo 04:** Na aba **“Alternar Empresa”**, selecione o tipo de usuário do sistema que estará vinculado ao papel ativo, ou seja, que estará apto para manifestar interesse, e clique em **“Confirmar”**.
 
 ![Figura 05 - Tela de acesso para pessoa física ou jurídica](imagens/Figura05.bmp)
 
