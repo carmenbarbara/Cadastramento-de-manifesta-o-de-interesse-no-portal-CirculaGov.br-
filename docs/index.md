@@ -16,7 +16,7 @@
 
 <p style="font-weight: bold; color: #d9534f; margin-top: -5px; margin-bottom: 20px;">PÚBLICO-ALVO: USUÁRIOS PRIVADOS (ORGANIZAÇÕES DA SOCIEDADE CIVIL- OSC e COOPERATIVAS DE CATADORES)</p>
 
-# TUTORIAL CADASTRAMENTO DE MANIFESTAÇÃO DE INTERESSE NO PORTAL CIRCULAGOV.BR
+# TUTORIAL CADASTRAMENTO DE MANIFESTAÇÃO DE INTERESSE NO CIRCULAGOV.BR
 
 **Objetivo:** Este passo a passo tem a finalidade de orientar os usuários privados (OSC’s e Cooperativas de Catadores) que desejam realizar o cadastro de manifestação de interesse em um anúncio de doação por meio do sistema CirculaGov (circulagov.sistema.gov.br).
 
