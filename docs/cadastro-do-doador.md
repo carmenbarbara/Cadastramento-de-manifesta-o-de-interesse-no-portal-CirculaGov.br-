@@ -13,7 +13,6 @@
 </div>
 
 <br aria-hidden="true">
-
 # ETAPA 1 - CADASTRO DO DOADOR
 
 **Passo 01:** Acesse o portal CirculaGov.br (circulagov.sistema.gov.br), clique no botão **“Entrar”** no canto superior direito da tela e, em seguida, selecione a opção **“Sou um usuário privado”**. Clique no botão **“Entrar com gov.br”**.
