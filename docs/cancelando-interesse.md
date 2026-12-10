@@ -13,7 +13,6 @@
 </div>
 
 <br aria-hidden="true">
-
 # ETAPA 3 - CANCELANDO INTERESSE EM UM ANÚNCIO
 
 **Passo 01:** Após manifestado interesse, por um motivo qualquer, a entidade pode desistir desse bem, desde que ainda esteja dentro do prazo de disponibilidade do anúncio.
