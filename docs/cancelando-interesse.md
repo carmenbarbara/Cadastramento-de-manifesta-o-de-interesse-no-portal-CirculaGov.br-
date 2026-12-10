@@ -13,6 +13,7 @@
 </div>
 
 <br aria-hidden="true">
+
 # ETAPA 3 - CANCELANDO INTERESSE EM UM ANÚNCIO
 
 **Passo 01:** Após manifestado interesse, por um motivo qualquer, a entidade pode desistir desse bem, desde que ainda esteja dentro do prazo de disponibilidade do anúncio.
@@ -37,13 +38,13 @@
 
 **Passo 05:** A seguir, confirme a exclusão de interesse no item.
 
-![Figura 19 - Confirmação de cancelamento de interesse](imagens/Figura19.png)
+![Figura 19 - Confirmação de cancelamento de interesse](imagens/Figura19.bmp)
 
 *Figura 19 - Confirmação de cancelamento de interesse*
 
 **Passo 06:** Por fim, uma mensagem de confirmação da exclusão do interesse será exibida.
 
-![Figura 20 - Sucesso da exclusão de interesse](imagens/Figura20.png)
+![Figura 20 - Sucesso da exclusão de interesse](imagens/Figura20.bmp)
 
 *Figura 20 - Sucesso de exclusão de interesse*
 
