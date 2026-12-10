@@ -46,3 +46,9 @@ table th {
 .wy-table-responsive {
   overflow-x: auto !important;
 }
+/* Arredonda todas as imagens da cartilha */
+.rst-content img,
+.md-content img,
+article img {
+    border-radius: 10px;
+}
