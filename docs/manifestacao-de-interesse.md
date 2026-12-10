@@ -13,8 +13,11 @@
 </div>
 
 <br aria-hidden="true">
-# ETAPA 2 - CADASTRO DA MANIFESTAÇÃO DE INTERESSE
 
+# ETAPA 2 - CADASTRO DA MANIFESTAÇÃO DE INTERESSE
+!!! warning "Atenção"
+    As OSC/OSCIP’s e as Cooperativas de Catadores somente poderão manifestar interesse em anúncios de Governo, conforme Decreto nº     12.785, de 19/12/2025.
+    
 **Passo 01:** O próximo passo é manifestar interesse em um anúncio que preencha os interesses da instituição, de acordo com o bem ou serviço, o tipo de material e em qual categoria de material/serviço se interessa. Devidamente logado e de volta à tela inicial, clique em **“Anúncios”**.
 
 ![Tela de acesso a anúncios](imagens/Figura08.bmp)
@@ -22,9 +25,6 @@
 *Tela de acesso a anúncios*
 
 **Passo 02:** Será apresentada uma tela com os anúncios disponíveis.
-
-!!! warning "Atenção"
-    As OSC/OSCIP’s e as Cooperativas de Catadores somente poderão manifestar interesse em anúncios de Governo, conforme Decreto nº     12.785, de 19/12/2025.
 
 ![Tela de anúncios](imagens/Figura09.bmp)
 
