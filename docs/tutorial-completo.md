@@ -72,6 +72,54 @@ O login será realizado no GovBR e você será redirecionado novamente à págin
 
 *Figura 7 - Tela de acesso para pessoa jurídica do tipo Cooperativa de Catadores*
 
+# ETAPA 2 - CADASTRO DA MANIFESTAÇÃO DE INTERESSE
+
+**Passo 01:** O próximo passo é manifestar interesse em um anúncio que preencha os interesses da instituição, de acordo com o bem ou serviço, o tipo de material e em qual categoria de material/serviço se interessa. Devidamente logado e de volta à tela inicial, clique em **“Anúncios”**.
+
+![Tela de acesso a anúncios](imagens/Figura08.bmp)
+
+*Figura 8 - Tela de acesso a anúncios*
+
+**Passo 02:** Será apresentada uma tela com os anúncios disponíveis.
+
+!!! warning "Atenção"
+    As OSC/OSCIP’s e as Cooperativas de Catadores somente poderão manifestar interesse em anúncios de Governo, conforme Decreto nº     12.785, de 19/12/2025.
+
+![Tela de anúncios](imagens/Figura09.bmp)
+
+*Figura 9 - Tela de anúncios*
+
+**Passo 03:** Selecione o item desejado clicando sobre ele.
+
+![Anúncio selecionado](imagens/Figura10.bmp)
+
+*Figura 10 - Anúncio selecionado*
+
+**Passo 04:** Caso haja interesse no item descrito, para manifestar interesse no bem clique em **“Tenho interesse”**.
+
+![Manifestação de interesse](imagens/Figura11.bmp)
+
+*Figura 11 - Manifestação de interesse*
+
+**Passo 05:** Ao clicar em **“Tenho interesse”** será aberta a tela de manifestação de interesse.
+
+![Inclusão de dados de interesse](imagens/Figura12.bmp)
+
+*Figura 12 - Inclusão de dados de interesse*
+
+**Passo 06:** Preencha a quantidade interessada, observações (se houverem), e clique em **“Confirmar interesse”**. Nome do interessado, telefone e e-mail estarão preenchidos automaticamente.
+
+![Confirmação de interesse](imagens/Figura13.bmp)
+
+*Figura 13 - Confirmação de interesse*
+
+**Passo 07:** Confirme o interesse clicando em **“Sim”**, se for o caso.
+
+![Confirmação de interesse](imagens/Figura14.bmp)
+
+*Figura 14 - Confirmação de interesse*
+
+**Passo 08:** Após manifestado interesse, uma mensagem de **“Inclusão realizada com sucesso”** será apresentada.
 
 
 
