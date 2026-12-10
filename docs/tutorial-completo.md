@@ -26,6 +26,51 @@ Para incluir um anúncio no CirculaGov, é necessário realizar o login no siste
 
 ## ACESSANDO O CIRCULAGOV COM O LOGIN ÚNICO PARA INCLUIR UM ANÚNCIO
 
+# ETAPA 1 - CADASTRO DO DOADOR
+
+**Passo 01:** Acesse o portal CirculaGov.br (circulagov.sistema.gov.br), clique no botão **“Entrar”** no canto superior direito da tela e, em seguida, selecione a opção **“Sou um usuário privado”**. Clique no botão **“Entrar com gov.br”**.
+
+![Tela inicial](imagens/Figura01.bmp)
+
+*Figura 1 - Tela inicial*
+
+![Tela de acesso de usuário privado](imagens/Figura02.bmp)
+
+*Figura 2 - Tela de acesso de usuário privado*
+
+**Passo 02:** Você será direcionado ao portal **“Acesso GovBR”**. Para o acesso, uma opção é usar o CPF e a senha cadastrados no GovBR. Em caso de pessoa jurídica, informe o CPF do sócio responsável pelo processo de doação.
+
+Outra forma de acesso é utilizando o certificado digital. Para isso, clique em **“Seu certificado digital”**, selecione o certificado digital (que deverá estar instalado e plugado previamente no computador).
+
+O login será realizado no GovBR e você será redirecionado novamente à página do CirculaGov.
+
+![Área de login Gov.br](imagens/Figura03.bmp)
+
+*Figura 3 - Área de login Gov.br*
+
+**Passo 03:** Já logado no CirculaGov com o GovBR, clique no botão **“Alternar perfil do usuário”**, no menu superior.
+
+![Alterar perfil de usuário](imagens/Figura04.bmp)
+
+*Figura 4 - Alterar perfil de usuário*
+
+**Passo 04:** Na aba **“Alternar perfil do usuário”**, selecione o tipo de usuário do sistema que estará vinculado ao papel ativo, ou seja, que estará apto para manifestar interesse, e clique em **“Confirmar”**.
+
+![Tela de acesso para pessoa física ou jurídica](imagens/Figura05.bmp)
+
+*Figura 5 - Tela de acesso para pessoa física ou jurídica*
+
+**Passo 05:** Para o acesso com o perfil da OSC, selecione o nome da empresa. Será apresentada a mensagem de que a empresa é privada, do tipo **OSC/OSCIP**, e que é possível manifestar interesse em anúncio, em conformidade com o Decreto n.º 12.785, de 19/12/2025.
+
+![Tela de acesso para pessoa jurídica do tipo OSC/OSCIP](imagens/Figura06.bmp)
+
+*Figura 6 - Tela de acesso para pessoa jurídica do tipo OSC/OSCIP*
+
+**Passo 06:** Para o acesso com o perfil de Cooperativa de Catadores, selecione o nome da empresa. Será apresentada a mensagem de que a empresa é privada, do tipo **Cooperativa de Catadores**, e que é possível manifestar interesse em anúncio, em conformidade com o Decreto n.º 12.785, de 19/12/2025.
+
+![Tela de acesso para pessoa jurídica do tipo Cooperativa de Catadores](imagens/Figura07.bmp)
+
+*Figura 7 - Tela de acesso para pessoa jurídica do tipo Cooperativa de Catadores*
 
 
 
