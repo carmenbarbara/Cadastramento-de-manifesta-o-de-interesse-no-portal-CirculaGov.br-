@@ -19,5 +19,5 @@ extra_css:
   - css/extra.css
 
 extra_javascript:
-  - js/custom.js
+  - js/customs.js
   - js/font-size.js
